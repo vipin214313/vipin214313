@@ -1,0 +1,448 @@
+<svg viewBox="0 0 800 3789" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMin meet" role="img" aria-label="Vipin Kumar Maurya - Full Stack Developer portfolio" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef2ff"/><stop offset="1" stop-color="#fdf2f8"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+<style>
+.nm{font:800 46px 'Segoe UI',Arial,sans-serif;fill:#0f172a}
+.rl{font:600 24px 'Segoe UI',Arial,sans-serif;fill:url(#accent)}
+.rl2{font:700 22px 'Segoe UI',Arial,sans-serif;fill:url(#accent)}
+.ft{font:800 28px 'Segoe UI',Arial,sans-serif;fill:#0f172a}
+.tg{font:400 16px 'Segoe UI',Arial,sans-serif;fill:#64748b}
+.tg2{font:400 14px 'Segoe UI',Arial,sans-serif;fill:#64748b}
+.st{font:700 26px 'Segoe UI',Arial,sans-serif;fill:#0f172a}
+.ct{font:700 17px 'Segoe UI',Arial,sans-serif;fill:#0f172a}
+.cs{font:600 14px 'Segoe UI',Arial,sans-serif;fill:#4338ca}
+.cd{font:400 14px 'Segoe UI',Arial,sans-serif;fill:#475569}
+.cd2{font:400 16px 'Segoe UI',Arial,sans-serif;fill:#334155}
+.cd2b{font:600 15px 'Segoe UI',Arial,sans-serif;fill:#1e293b}
+.pd{font:700 13px 'Segoe UI',Arial,sans-serif}
+.pd2{font:700 12px 'Segoe UI',Arial,sans-serif;fill:#6366f1}
+.ch{font:600 15px 'Segoe UI',Arial,sans-serif;fill:#1e293b}
+.gl{font:700 15px 'Segoe UI',Arial,sans-serif;fill:#64748b}
+.tech{font:600 13px 'Segoe UI',Arial,sans-serif;fill:#6366f1}
+.ck{font:700 14px 'Segoe UI',Arial,sans-serif;fill:#16a34a}
+.sn{font:800 38px 'Segoe UI',Arial,sans-serif}
+.okb{font:700 14px 'Segoe UI',Arial,sans-serif;fill:#16a34a}
+.late{animation:late 0s linear both}
+@keyframes late{from{opacity:0}}
+.rise{animation:rise .8s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+.flow{animation:flow 1.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-16}}
+.flowx{animation:flowx 1s linear infinite}
+@keyframes flowx{to{stroke-dashoffset:-10}}
+</style>
+</defs>
+<rect width="800" height="3789" rx="18" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect width="800" height="350" rx="18" fill="url(#bg)"/>
+<circle cx="700" cy="40" r="150" fill="#6366f1" opacity=".10"/><circle cx="760" cy="300" r="120" fill="#ec4899" opacity=".10"/>
+<circle cx="361" cy="107" r="3" fill="#6366f1" opacity=".5"><animate attributeName="cy" values="107;85;107" dur="5s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="5s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="578" cy="78" r="2.5" fill="#0891b2" opacity=".5"><animate attributeName="cy" values="78;56;78" dur="5s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="5s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle cx="249" cy="49" r="1.5" fill="#d97706" opacity=".5"><animate attributeName="cy" values="49;27;49" dur="8s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="8s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="101" cy="153" r="1.5" fill="#6366f1" opacity=".5"><animate attributeName="cy" values="153;131;153" dur="8s" begin="0.9s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="8s" begin="0.9s" repeatCount="indefinite"/></circle>
+<circle cx="609" cy="93" r="2" fill="#0891b2" opacity=".5"><animate attributeName="cy" values="93;71;93" dur="5s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="5s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="629" cy="233" r="1.5" fill="#6366f1" opacity=".5"><animate attributeName="cy" values="233;211;233" dur="6s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="6s" begin="1.5s" repeatCount="indefinite"/></circle>
+<circle cx="600" cy="98" r="2.5" fill="#6366f1" opacity=".5"><animate attributeName="cy" values="98;76;98" dur="8s" begin="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="8s" begin="1.8s" repeatCount="indefinite"/></circle>
+<circle cx="583" cy="90" r="2.5" fill="#6366f1" opacity=".5"><animate attributeName="cy" values="90;68;90" dur="6s" begin="2.1s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="6s" begin="2.1s" repeatCount="indefinite"/></circle>
+<circle cx="625" cy="322" r="2" fill="#6366f1" opacity=".5"><animate attributeName="cy" values="322;300;322" dur="7s" begin="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="7s" begin="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="590" cy="62" r="1.5" fill="#d97706" opacity=".5"><animate attributeName="cy" values="62;40;62" dur="6s" begin="2.7s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="6s" begin="2.7s" repeatCount="indefinite"/></circle>
+<circle cx="726" cy="302" r="3" fill="#d97706" opacity=".5"><animate attributeName="cy" values="302;280;302" dur="7s" begin="3.0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="7s" begin="3.0s" repeatCount="indefinite"/></circle>
+<circle cx="629" cy="262" r="2.5" fill="#6366f1" opacity=".5"><animate attributeName="cy" values="262;240;262" dur="7s" begin="3.3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="7s" begin="3.3s" repeatCount="indefinite"/></circle>
+<circle cx="214" cy="154" r="1.5" fill="#0891b2" opacity=".5"><animate attributeName="cy" values="154;132;154" dur="7s" begin="3.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="7s" begin="3.6s" repeatCount="indefinite"/></circle>
+<circle cx="536" cy="205" r="3" fill="#0891b2" opacity=".5"><animate attributeName="cy" values="205;183;205" dur="7s" begin="3.9s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="7s" begin="3.9s" repeatCount="indefinite"/></circle>
+<g class="rise" style="animation-delay:.1s">
+<text x="40" y="85" class="nm" text-anchor="start">Vipin Kumar Maurya</text>
+<text x="40" y="125" class="rl" text-anchor="start">Full Stack Developer  •  Java  |  C#  |  .NET</text>
+</g>
+<text x="40" y="156" class="tg" opacity="0">→ Java Full Stack Developer<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.000;0.020;0.230;0.250;1" dur="12.8s" repeatCount="indefinite"/></text>
+<text x="40" y="156" class="tg" opacity="0">→ C# (.NET) Developer<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.250;0.270;0.480;0.500;1" dur="12.8s" repeatCount="indefinite"/></text>
+<text x="40" y="156" class="tg" opacity="0">→ Frontend: HTML  •  CSS  •  Bootstrap<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.500;0.520;0.730;0.750;1" dur="12.8s" repeatCount="indefinite"/></text>
+<text x="40" y="156" class="tg" opacity="0">→ Backend: Spring Boot  •  JDBC  •  MySQL<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.750;0.770;0.980;1.000;1" dur="12.8s" repeatCount="indefinite"/></text>
+<g class="rise" style="animation-delay:.5s">
+<rect x="40" y="174" width="248" height="30" rx="15" fill="#ffffff" stroke="#0A66C2"/>
+<text x="164" y="194" class="ch" text-anchor="middle">in  linkedin.com/in/vipin214313</text>
+<rect x="298" y="174" width="226" height="30" rx="15" fill="#ffffff" stroke="#94a3b8"/>
+<text x="411" y="194" class="ch" text-anchor="middle">github.com/vipin214313</text>
+<rect x="40" y="214" width="330" height="28" rx="14" fill="#16a34a" fill-opacity=".15" stroke="#16a34a"/>
+<text x="205" y="233" class="okb" text-anchor="middle">✓  C# (.NET) Apprenticeship Completed</text>
+</g>
+<g class="rise" style="animation-delay:.6s"><rect x="556" y="36" width="216" height="158" rx="12" fill="#ffffff" stroke="#dbe3ee"/>
+<circle cx="572" cy="52" r="4.5" fill="#f87171"/><circle cx="588" cy="52" r="4.5" fill="#ea580c"/><circle cx="604" cy="52" r="4.5" fill="#16a34a"/></g>
+<clipPath id="cp0"><rect x="564" y="66" width="0" height="20"><animate attributeName="width" values="0;204;204;0" keyTimes="0;.1;.93;1" dur="11s" begin="0.8s" repeatCount="indefinite"/></rect></clipPath>
+<text x="568" y="80" xml:space="preserve" clip-path="url(#cp0)" style="font:12px Consolas,'Courier New',monospace;fill:#1e293b"><tspan fill="#d97706">const</tspan> dev = {</text>
+<clipPath id="cp1"><rect x="564" y="84" width="0" height="20"><animate attributeName="width" values="0;204;204;0" keyTimes="0;.1;.93;1" dur="11s" begin="1.6s" repeatCount="indefinite"/></rect></clipPath>
+<text x="568" y="98" xml:space="preserve" clip-path="url(#cp1)" style="font:12px Consolas,'Courier New',monospace;fill:#1e293b">  name: <tspan fill="#16a34a">"Vipin"</tspan>,</text>
+<clipPath id="cp2"><rect x="564" y="102" width="0" height="20"><animate attributeName="width" values="0;204;204;0" keyTimes="0;.1;.93;1" dur="11s" begin="2.4s" repeatCount="indefinite"/></rect></clipPath>
+<text x="568" y="116" xml:space="preserve" clip-path="url(#cp2)" style="font:12px Consolas,'Courier New',monospace;fill:#1e293b">  stack: <tspan fill="#16a34a">["Java","C#"]</tspan>,</text>
+<clipPath id="cp3"><rect x="564" y="120" width="0" height="20"><animate attributeName="width" values="0;204;204;0" keyTimes="0;.1;.93;1" dur="11s" begin="3.2s" repeatCount="indefinite"/></rect></clipPath>
+<text x="568" y="134" xml:space="preserve" clip-path="url(#cp3)" style="font:12px Consolas,'Courier New',monospace;fill:#1e293b">  apprenticeship: <tspan fill="#ea580c">"done ✓"</tspan>,</text>
+<clipPath id="cp4"><rect x="564" y="138" width="0" height="20"><animate attributeName="width" values="0;204;204;0" keyTimes="0;.1;.93;1" dur="11s" begin="4.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="568" y="152" xml:space="preserve" clip-path="url(#cp4)" style="font:12px Consolas,'Courier New',monospace;fill:#1e293b">  openToWork: <tspan fill="#6366f1">true</tspan></text>
+<clipPath id="cp5"><rect x="564" y="156" width="0" height="20"><animate attributeName="width" values="0;204;204;0" keyTimes="0;.1;.93;1" dur="11s" begin="4.8s" repeatCount="indefinite"/></rect></clipPath>
+<text x="568" y="170" xml:space="preserve" clip-path="url(#cp5)" style="font:12px Consolas,'Courier New',monospace;fill:#1e293b">};</text>
+<rect x="568" y="176" width="7" height="14" fill="#6366f1"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<g class="rise" style="animation-delay:.9s">
+<rect x="93" y="273" width="74" height="38" rx="19" fill="#ffffff" stroke="#6366f1" stroke-width="1.6"/>
+<text x="130.0" y="297" class="ch" text-anchor="middle">Java</text>
+<line x1="173" y1="292" x2="207" y2="292" stroke="#6366f1" stroke-width="2.5" stroke-dasharray="4 6" class="flowx"/>
+<polygon points="-4.95,-4.4 6.050000000000001,0 -4.95,4.4" fill="url(#accent)"><animateMotion dur="1.6s" begin="0.0s" repeatCount="indefinite" path="M173,292 H207"/></polygon>
+<rect x="213" y="273" width="144" height="38" rx="19" fill="#ffffff" stroke="#6366f1" stroke-width="1.6"/>
+<text x="285.0" y="297" class="ch" text-anchor="middle">Spring Boot</text>
+<line x1="363" y1="292" x2="397" y2="292" stroke="#6366f1" stroke-width="2.5" stroke-dasharray="4 6" class="flowx"/>
+<polygon points="-4.95,-4.4 6.050000000000001,0 -4.95,4.4" fill="url(#accent)"><animateMotion dur="1.6s" begin="0.3s" repeatCount="indefinite" path="M363,292 H397"/></polygon>
+<rect x="403" y="273" width="84" height="38" rx="19" fill="#ffffff" stroke="#6366f1" stroke-width="1.6"/>
+<text x="445.0" y="297" class="ch" text-anchor="middle">MySQL</text>
+<line x1="493" y1="292" x2="527" y2="292" stroke="#6366f1" stroke-width="2.5" stroke-dasharray="4 6" class="flowx"/>
+<polygon points="-4.95,-4.4 6.050000000000001,0 -4.95,4.4" fill="url(#accent)"><animateMotion dur="1.6s" begin="0.6s" repeatCount="indefinite" path="M493,292 H527"/></polygon>
+<rect x="533" y="273" width="54" height="38" rx="19" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+<text x="560.0" y="297" class="ch" text-anchor="middle">C#</text>
+<line x1="593" y1="292" x2="627" y2="292" stroke="#6366f1" stroke-width="2.5" stroke-dasharray="4 6" class="flowx"/>
+<polygon points="-4.95,-4.4 6.050000000000001,0 -4.95,4.4" fill="url(#accent)"><animateMotion dur="1.6s" begin="0.8999999999999999s" repeatCount="indefinite" path="M593,292 H627"/></polygon>
+<rect x="633" y="273" width="74" height="38" rx="19" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+<text x="670.0" y="297" class="ch" text-anchor="middle">.NET</text>
+</g>
+<g class="rise" style="animation-delay:1.00s"><rect x="40" y="374" width="168" height="88" rx="14" fill="#ffffff" stroke="#6366f1" stroke-opacity=".8"/>
+<rect x="54" y="444" width="140" height="3" rx="1.5" fill="#6366f1" opacity=".35"/>
+<text x="124" y="420" class="sn" text-anchor="middle" fill="#6366f1" visibility="hidden">0<set attributeName="visibility" to="visible" begin="1.20s" dur="0.14s"/></text>
+<text x="124" y="420" class="sn" text-anchor="middle" fill="#6366f1" visibility="hidden">1<set attributeName="visibility" to="visible" begin="1.34s" dur="0.14s"/></text>
+<text x="124" y="420" class="sn" text-anchor="middle" fill="#6366f1" visibility="hidden">2<set attributeName="visibility" to="visible" begin="1.48s" dur="0.14s"/></text>
+<text x="124" y="420" class="sn" text-anchor="middle" fill="#6366f1" visibility="hidden">3<set attributeName="visibility" to="visible" begin="1.62s" dur="0.14s"/></text>
+<text x="124" y="420" class="sn" text-anchor="middle" fill="#6366f1" visibility="hidden">4<set attributeName="visibility" to="visible" begin="1.76s" dur="0.14s"/></text>
+<text x="124" y="424" class="sn late" text-anchor="middle" fill="#6366f1" style="animation-delay:1.90s">5</text>
+<text x="124" y="436" class="tg2" text-anchor="middle">Certifications</text>
+</g>
+<g class="rise" style="animation-delay:1.15s"><rect x="224" y="374" width="168" height="88" rx="14" fill="#ffffff" stroke="#d97706" stroke-opacity=".8"/>
+<rect x="238" y="444" width="140" height="3" rx="1.5" fill="#d97706" opacity=".35"/>
+<text x="308" y="420" class="sn" text-anchor="middle" fill="#d97706" visibility="hidden">0<set attributeName="visibility" to="visible" begin="1.35s" dur="0.14s"/></text>
+<text x="308" y="420" class="sn" text-anchor="middle" fill="#d97706" visibility="hidden">1<set attributeName="visibility" to="visible" begin="1.49s" dur="0.14s"/></text>
+<text x="308" y="420" class="sn" text-anchor="middle" fill="#d97706" visibility="hidden">2<set attributeName="visibility" to="visible" begin="1.63s" dur="0.14s"/></text>
+<text x="308" y="420" class="sn" text-anchor="middle" fill="#d97706" visibility="hidden">3<set attributeName="visibility" to="visible" begin="1.77s" dur="0.14s"/></text>
+<text x="308" y="420" class="sn" text-anchor="middle" fill="#d97706" visibility="hidden">4<set attributeName="visibility" to="visible" begin="1.91s" dur="0.14s"/></text>
+<text x="308" y="424" class="sn late" text-anchor="middle" fill="#d97706" style="animation-delay:2.05s">5</text>
+<text x="308" y="436" class="tg2" text-anchor="middle">Projects Built</text>
+</g>
+<g class="rise" style="animation-delay:1.30s"><rect x="408" y="374" width="168" height="88" rx="14" fill="#ffffff" stroke="#0891b2" stroke-opacity=".8"/>
+<rect x="422" y="444" width="140" height="3" rx="1.5" fill="#0891b2" opacity=".35"/>
+<text x="492" y="420" class="sn" text-anchor="middle" fill="#0891b2" visibility="hidden">0<set attributeName="visibility" to="visible" begin="1.50s" dur="0.14s"/></text>
+<text x="492" y="420" class="sn" text-anchor="middle" fill="#0891b2" visibility="hidden">1<set attributeName="visibility" to="visible" begin="1.64s" dur="0.14s"/></text>
+<text x="492" y="420" class="sn" text-anchor="middle" fill="#0891b2" visibility="hidden">2<set attributeName="visibility" to="visible" begin="1.78s" dur="0.14s"/></text>
+<text x="492" y="424" class="sn late" text-anchor="middle" fill="#0891b2" style="animation-delay:1.92s">3</text>
+<text x="492" y="436" class="tg2" text-anchor="middle">Core Tech Stacks</text>
+</g>
+<g class="rise" style="animation-delay:1.45s"><rect x="592" y="374" width="168" height="88" rx="14" fill="#ffffff" stroke="#ea580c" stroke-opacity=".8"/>
+<rect x="606" y="444" width="140" height="3" rx="1.5" fill="#ea580c" opacity=".35"/>
+<text x="676" y="420" class="sn" text-anchor="middle" fill="#ea580c" visibility="hidden">0<set attributeName="visibility" to="visible" begin="1.65s" dur="0.14s"/></text>
+<text x="676" y="420" class="sn" text-anchor="middle" fill="#ea580c" visibility="hidden">1<set attributeName="visibility" to="visible" begin="1.79s" dur="0.14s"/></text>
+<text x="676" y="420" class="sn" text-anchor="middle" fill="#ea580c" visibility="hidden">2<set attributeName="visibility" to="visible" begin="1.93s" dur="0.14s"/></text>
+<text x="676" y="420" class="sn" text-anchor="middle" fill="#ea580c" visibility="hidden">3<set attributeName="visibility" to="visible" begin="2.07s" dur="0.14s"/></text>
+<text x="676" y="420" class="sn" text-anchor="middle" fill="#ea580c" visibility="hidden">4<set attributeName="visibility" to="visible" begin="2.21s" dur="0.14s"/></text>
+<text x="676" y="420" class="sn" text-anchor="middle" fill="#ea580c" visibility="hidden">5<set attributeName="visibility" to="visible" begin="2.35s" dur="0.14s"/></text>
+<text x="676" y="420" class="sn" text-anchor="middle" fill="#ea580c" visibility="hidden">6<set attributeName="visibility" to="visible" begin="2.49s" dur="0.14s"/></text>
+<text x="676" y="420" class="sn" text-anchor="middle" fill="#ea580c" visibility="hidden">7<set attributeName="visibility" to="visible" begin="2.63s" dur="0.14s"/></text>
+<text x="676" y="420" class="sn" text-anchor="middle" fill="#ea580c" visibility="hidden">8<set attributeName="visibility" to="visible" begin="2.77s" dur="0.14s"/></text>
+<text x="676" y="420" class="sn" text-anchor="middle" fill="#ea580c" visibility="hidden">9<set attributeName="visibility" to="visible" begin="2.91s" dur="0.14s"/></text>
+<text x="676" y="424" class="sn late" text-anchor="middle" fill="#ea580c" style="animation-delay:3.05s">10</text>
+<text x="676" y="436" class="tg2" text-anchor="middle">Journey Milestones</text>
+</g>
+<rect x="40" y="496" width="6" height="28" rx="3" fill="url(#accent)"/>
+<text x="60" y="519" class="st" text-anchor="start">About Me</text>
+<rect x="40" y="548" width="720" height="150" rx="12" fill="#ffffff" stroke="#dbe3ee" stroke-opacity=".8"/>
+<text x="60" y="580" class="cd2" text-anchor="start">Aspiring Full-Stack Developer with a B.Tech in Information Technology (2018).</text>
+<text x="60" y="604" class="cd2" text-anchor="start">Trained in Java full-stack development (Simplilearn, 2024) and completed a C# (.NET)</text>
+<text x="60" y="628" class="cd2" text-anchor="start">apprenticeship at MECATREDZ Softwares Pvt. Ltd., Lucknow. Open to Full Stack,</text>
+<text x="60" y="652" class="cd2" text-anchor="start">Frontend and Backend roles - building reliable, scalable applications while</text>
+<text x="60" y="676" class="cd2" text-anchor="start">continuously learning.</text>
+<rect x="40" y="734" width="6" height="28" rx="3" fill="url(#accent)"/>
+<text x="60" y="757" class="st" text-anchor="start">My Journey</text>
+<text x="760" y="756" class="tg2" text-anchor="end">education  •  training  •  work</text>
+<circle cx="60" cy="778" r="5" fill="#6366f1"/>
+<text x="72" y="783" class="tg2" text-anchor="start">Education</text>
+<circle cx="160" cy="778" r="5" fill="#0891b2"/>
+<text x="172" y="783" class="tg2" text-anchor="start">Training</text>
+<circle cx="253" cy="778" r="5" fill="#ea580c"/>
+<text x="265" y="783" class="tg2" text-anchor="start">Work</text>
+<circle cx="316" cy="778" r="5" fill="#16a34a"/>
+<text x="328" y="783" class="tg2" text-anchor="start">Apprenticeship</text>
+<circle cx="453" cy="778" r="5" fill="#ec4899"/>
+<text x="465" y="783" class="tg2" text-anchor="start">Next</text>
+<line x1="400" y1="794" x2="400" y2="1985" stroke="#dbe3ee" stroke-width="5" stroke-linecap="round"/>
+<line x1="400" y1="794" x2="400" y2="1985" stroke="url(#accent)" stroke-width="3" stroke-dasharray="2 14" stroke-linecap="round" class="flow"/>
+<g class="rise" style="animation-delay:0.20s">
+<rect x="30" y="800" width="340" height="132" rx="12" fill="#ffffff" stroke="#6366f1" stroke-opacity=".75"/>
+<rect x="46" y="814" width="52" height="22" rx="11" fill="#6366f1" fill-opacity=".18" stroke="#6366f1"/>
+<text x="72" y="830" class="pd" fill="#6366f1" text-anchor="middle">2012</text>
+<text x="46" y="864" class="ct">High School (U.P Board)</text>
+<text x="46" y="886" class="cs">M. H. Inter College, Jaunpur</text>
+<text x="46" y="909" class="cd">•</text><text x="57" y="909" class="cd">Scored 76%</text>
+<line x1="370" y1="830" x2="389" y2="830" stroke="#6366f1" stroke-width="2" stroke-opacity=".6"/>
+<circle cx="400" cy="830" r="9" fill="#ffffff" stroke="#6366f1" stroke-width="3"/>
+<circle cx="400" cy="830" r="9" fill="none" stroke="#6366f1" stroke-width="2"><animate attributeName="r" values="9;22;9" dur="3s" repeatCount="indefinite" begin="0.0s"/><animate attributeName="opacity" values=".8;0;.8" dur="3s" repeatCount="indefinite" begin="0.0s"/></circle>
+</g>
+<g class="rise" style="animation-delay:0.45s">
+<rect x="430" y="870" width="340" height="170" rx="12" fill="#ffffff" stroke="#0891b2" stroke-opacity=".75"/>
+<rect x="446" y="884" width="52" height="22" rx="11" fill="#0891b2" fill-opacity=".18" stroke="#0891b2"/>
+<text x="472" y="900" class="pd" fill="#0891b2" text-anchor="middle">2013</text>
+<text x="446" y="934" class="ct">ADCA</text>
+<text x="446" y="956" class="cs">Samay Computer Institute, Jaunpur</text>
+<text x="446" y="979" class="cd">•</text><text x="457" y="979" class="cd">Completed 18/03/2013 - Grade A+</text>
+<text x="446" y="998" class="cd">•</text><text x="457" y="998" class="cd">MS Office, Internet, Tally, HTML and</text>
+<text x="457" y="1017" class="cd">basic programming concepts</text>
+<line x1="411" y1="900" x2="430" y2="900" stroke="#0891b2" stroke-width="2" stroke-opacity=".6"/>
+<circle cx="400" cy="900" r="9" fill="#ffffff" stroke="#0891b2" stroke-width="3"/>
+<circle cx="400" cy="900" r="9" fill="none" stroke="#0891b2" stroke-width="2"><animate attributeName="r" values="9;22;9" dur="3s" repeatCount="indefinite" begin="0.4s"/><animate attributeName="opacity" values=".8;0;.8" dur="3s" repeatCount="indefinite" begin="0.4s"/></circle>
+</g>
+<g class="rise" style="animation-delay:0.70s">
+<rect x="30" y="950" width="340" height="132" rx="12" fill="#ffffff" stroke="#6366f1" stroke-opacity=".75"/>
+<rect x="46" y="964" width="52" height="22" rx="11" fill="#6366f1" fill-opacity=".18" stroke="#6366f1"/>
+<text x="72" y="980" class="pd" fill="#6366f1" text-anchor="middle">2014</text>
+<text x="46" y="1014" class="ct">Intermediate (U.P Board)</text>
+<text x="46" y="1036" class="cs">M. H. Inter College, Jaunpur</text>
+<text x="46" y="1059" class="cd">•</text><text x="57" y="1059" class="cd">Scored 65%</text>
+<line x1="370" y1="980" x2="389" y2="980" stroke="#6366f1" stroke-width="2" stroke-opacity=".6"/>
+<circle cx="400" cy="980" r="9" fill="#ffffff" stroke="#6366f1" stroke-width="3"/>
+<circle cx="400" cy="980" r="9" fill="none" stroke="#6366f1" stroke-width="2"><animate attributeName="r" values="9;22;9" dur="3s" repeatCount="indefinite" begin="0.8s"/><animate attributeName="opacity" values=".8;0;.8" dur="3s" repeatCount="indefinite" begin="0.8s"/></circle>
+</g>
+<g class="rise" style="animation-delay:0.95s">
+<rect x="430" y="1058" width="340" height="170" rx="12" fill="#ffffff" stroke="#0891b2" stroke-opacity=".75"/>
+<rect x="446" y="1072" width="128" height="22" rx="11" fill="#0891b2" fill-opacity=".18" stroke="#0891b2"/>
+<text x="510" y="1088" class="pd" fill="#0891b2" text-anchor="middle">Jun - Jul 2017</text>
+<text x="446" y="1122" class="ct">Java Summer Training</text>
+<text x="446" y="1144" class="cs">HP Computer Institute, Kakadev, Kanpur</text>
+<text x="446" y="1167" class="cd">•</text><text x="457" y="1167" class="cd">01/06/2017 to 10/07/2017</text>
+<text x="446" y="1186" class="cd">•</text><text x="457" y="1186" class="cd">Basic to intermediate Java programming</text>
+<text x="446" y="1205" class="cd">•</text><text x="457" y="1205" class="cd">Mini Java programs and logic building</text>
+<line x1="411" y1="1088" x2="430" y2="1088" stroke="#0891b2" stroke-width="2" stroke-opacity=".6"/>
+<circle cx="400" cy="1088" r="9" fill="#ffffff" stroke="#0891b2" stroke-width="3"/>
+<circle cx="400" cy="1088" r="9" fill="none" stroke="#0891b2" stroke-width="2"><animate attributeName="r" values="9;22;9" dur="3s" repeatCount="indefinite" begin="1.2s"/><animate attributeName="opacity" values=".8;0;.8" dur="3s" repeatCount="indefinite" begin="1.2s"/></circle>
+</g>
+<g class="rise" style="animation-delay:1.20s">
+<rect x="30" y="1128" width="340" height="173" rx="12" fill="#ffffff" stroke="#6366f1" stroke-opacity=".75"/>
+<rect x="46" y="1142" width="52" height="22" rx="11" fill="#6366f1" fill-opacity=".18" stroke="#6366f1"/>
+<text x="72" y="1158" class="pd" fill="#6366f1" text-anchor="middle">2018</text>
+<text x="46" y="1192" class="ct">B.Tech in Information</text>
+<text x="46" y="1214" class="ct">Technology</text>
+<text x="46" y="1236" class="cs">V. B. S. Purvanchal University,</text>
+<text x="46" y="1255" class="cs">Jaunpur</text>
+<text x="46" y="1278" class="cd">•</text><text x="57" y="1278" class="cd">Scored 61%</text>
+<line x1="370" y1="1158" x2="389" y2="1158" stroke="#6366f1" stroke-width="2" stroke-opacity=".6"/>
+<circle cx="400" cy="1158" r="9" fill="#ffffff" stroke="#6366f1" stroke-width="3"/>
+<circle cx="400" cy="1158" r="9" fill="none" stroke="#6366f1" stroke-width="2"><animate attributeName="r" values="9;22;9" dur="3s" repeatCount="indefinite" begin="1.6s"/><animate attributeName="opacity" values=".8;0;.8" dur="3s" repeatCount="indefinite" begin="1.6s"/></circle>
+</g>
+<g class="rise" style="animation-delay:1.45s">
+<rect x="430" y="1246" width="340" height="230" rx="12" fill="#ffffff" stroke="#0891b2" stroke-opacity=".75"/>
+<rect x="446" y="1260" width="166" height="22" rx="11" fill="#0891b2" fill-opacity=".18" stroke="#0891b2"/>
+<text x="529" y="1276" class="pd" fill="#0891b2" text-anchor="middle">May 2019 - Mar 2020</text>
+<text x="446" y="1310" class="ct">Master in Network</text>
+<text x="446" y="1332" class="ct">Administration</text>
+<text x="446" y="1354" class="cs">Jetking (Karol Bagh &amp; Varanasi)</text>
+<text x="446" y="1377" class="cd">•</text><text x="457" y="1377" class="cd">Advanced system and network training</text>
+<text x="457" y="1396" class="cd">program</text>
+<text x="446" y="1415" class="cd">•</text><text x="457" y="1415" class="cd">Moved to Varanasi centre in Sep 2019</text>
+<text x="446" y="1434" class="cd">•</text><text x="457" y="1434" class="cd">Left incomplete due to financial</text>
+<text x="457" y="1453" class="cd">difficulties during COVID lockdown</text>
+<line x1="411" y1="1276" x2="430" y2="1276" stroke="#0891b2" stroke-width="2" stroke-opacity=".6"/>
+<circle cx="400" cy="1276" r="9" fill="#ffffff" stroke="#0891b2" stroke-width="3"/>
+<circle cx="400" cy="1276" r="9" fill="none" stroke="#0891b2" stroke-width="2"><animate attributeName="r" values="9;22;9" dur="3s" repeatCount="indefinite" begin="2.0s"/><animate attributeName="opacity" values=".8;0;.8" dur="3s" repeatCount="indefinite" begin="2.0s"/></circle>
+</g>
+<g class="rise" style="animation-delay:1.70s">
+<rect x="30" y="1319" width="340" height="208" rx="12" fill="#ffffff" stroke="#ea580c" stroke-opacity=".75"/>
+<rect x="46" y="1333" width="166" height="22" rx="11" fill="#ea580c" fill-opacity=".18" stroke="#ea580c"/>
+<text x="129" y="1349" class="pd" fill="#ea580c" text-anchor="middle">Mar 2020 - Apr 2022</text>
+<text x="46" y="1383" class="ct">Career Break</text>
+<text x="46" y="1405" class="cs">Self-study and exam preparation</text>
+<text x="46" y="1428" class="cd">•</text><text x="57" y="1428" class="cd">Prepared for government exams</text>
+<text x="46" y="1447" class="cd">•</text><text x="57" y="1447" class="cd">Learned computer basics and programming</text>
+<text x="57" y="1466" class="cd">on my own</text>
+<text x="46" y="1485" class="cd">•</text><text x="57" y="1485" class="cd">Cleared NIELIT CCC exam (Sep 2020,</text>
+<text x="57" y="1504" class="cd">Grade C)</text>
+<line x1="370" y1="1349" x2="389" y2="1349" stroke="#ea580c" stroke-width="2" stroke-opacity=".6"/>
+<circle cx="400" cy="1349" r="9" fill="#ffffff" stroke="#ea580c" stroke-width="3"/>
+<circle cx="400" cy="1349" r="9" fill="none" stroke="#ea580c" stroke-width="2"><animate attributeName="r" values="9;22;9" dur="3s" repeatCount="indefinite" begin="2.4s"/><animate attributeName="opacity" values=".8;0;.8" dur="3s" repeatCount="indefinite" begin="2.4s"/></circle>
+</g>
+<g class="rise" style="animation-delay:1.95s">
+<rect x="430" y="1494" width="340" height="208" rx="12" fill="#ffffff" stroke="#ea580c" stroke-opacity=".75"/>
+<rect x="446" y="1508" width="166" height="22" rx="11" fill="#ea580c" fill-opacity=".18" stroke="#ea580c"/>
+<text x="529" y="1524" class="pd" fill="#ea580c" text-anchor="middle">Apr 2022 - Mar 2023</text>
+<text x="446" y="1558" class="ct">Field Executive</text>
+<text x="446" y="1580" class="cs">BSMJ Nidhi Limited Pvt. Ltd.</text>
+<text x="446" y="1603" class="cd">•</text><text x="457" y="1603" class="cd">Field operations and customer handling</text>
+<text x="446" y="1622" class="cd">•</text><text x="457" y="1622" class="cd">Document verification and client</text>
+<text x="457" y="1641" class="cd">services</text>
+<text x="446" y="1660" class="cd">•</text><text x="457" y="1660" class="cd">Left to focus fully on a software</text>
+<text x="457" y="1679" class="cd">career</text>
+<line x1="411" y1="1524" x2="430" y2="1524" stroke="#ea580c" stroke-width="2" stroke-opacity=".6"/>
+<circle cx="400" cy="1524" r="9" fill="#ffffff" stroke="#ea580c" stroke-width="3"/>
+<circle cx="400" cy="1524" r="9" fill="none" stroke="#ea580c" stroke-width="2"><animate attributeName="r" values="9;22;9" dur="3s" repeatCount="indefinite" begin="2.8s"/><animate attributeName="opacity" values=".8;0;.8" dur="3s" repeatCount="indefinite" begin="2.8s"/></circle>
+</g>
+<g class="rise" style="animation-delay:2.20s">
+<rect x="30" y="1564" width="340" height="170" rx="12" fill="#ffffff" stroke="#0891b2" stroke-opacity=".75"/>
+<rect x="46" y="1578" width="128" height="22" rx="11" fill="#0891b2" fill-opacity=".18" stroke="#0891b2"/>
+<text x="110" y="1594" class="pd" fill="#0891b2" text-anchor="middle">Jan - Nov 2024</text>
+<text x="46" y="1628" class="ct">Full Stack Java Developer</text>
+<text x="46" y="1650" class="cs">Simplilearn</text>
+<text x="46" y="1673" class="cd">•</text><text x="57" y="1673" class="cd">Intensive Java backend, frontend and</text>
+<text x="57" y="1692" class="cd">live project training</text>
+<text x="46" y="1711" class="cd">•</text><text x="57" y="1711" class="cd">5 certifications earned (see below)</text>
+<line x1="370" y1="1594" x2="389" y2="1594" stroke="#0891b2" stroke-width="2" stroke-opacity=".6"/>
+<circle cx="400" cy="1594" r="9" fill="#ffffff" stroke="#0891b2" stroke-width="3"/>
+<circle cx="400" cy="1594" r="9" fill="none" stroke="#0891b2" stroke-width="2"><animate attributeName="r" values="9;22;9" dur="3s" repeatCount="indefinite" begin="3.2s"/><animate attributeName="opacity" values=".8;0;.8" dur="3s" repeatCount="indefinite" begin="3.2s"/></circle>
+</g>
+<g class="rise" style="animation-delay:2.45s">
+<rect x="430" y="1720" width="340" height="189" rx="12" fill="#ffffff" stroke="#16a34a" stroke-opacity=".75"/>
+<rect x="446" y="1734" width="128" height="22" rx="11" fill="#16a34a" fill-opacity=".18" stroke="#16a34a"/>
+<text x="510" y="1750" class="pd" fill="#16a34a" text-anchor="middle">Aug - Dec 2026</text>
+<rect x="582" y="1734" width="96" height="22" rx="11" fill="#16a34a" stroke="#16a34a"/>
+<text x="630" y="1750" class="pd" fill="#ffffff" text-anchor="middle">✓ COMPLETED</text>
+<text x="446" y="1784" class="ct">Apprentice, C# (.NET)</text>
+<text x="446" y="1806" class="cs">MECATREDZ Softwares Pvt. Ltd., Lucknow</text>
+<text x="446" y="1829" class="cd">•</text><text x="457" y="1829" class="cd">On-site apprenticeship completed</text>
+<text x="446" y="1848" class="cd">•</text><text x="457" y="1848" class="cd">Learned C, HTML, CSS, Bootstrap, SQL</text>
+<text x="457" y="1867" class="cd">and JavaScript</text>
+<text x="446" y="1886" class="cd">•</text><text x="457" y="1886" class="cd">Completed C# (.NET) training</text>
+<line x1="411" y1="1750" x2="430" y2="1750" stroke="#16a34a" stroke-width="2" stroke-opacity=".6"/>
+<circle cx="400" cy="1750" r="9" fill="#ffffff" stroke="#16a34a" stroke-width="3"/>
+<circle cx="400" cy="1750" r="9" fill="none" stroke="#16a34a" stroke-width="2"><animate attributeName="r" values="9;22;9" dur="3s" repeatCount="indefinite" begin="3.6s"/><animate attributeName="opacity" values=".8;0;.8" dur="3s" repeatCount="indefinite" begin="3.6s"/></circle>
+</g>
+<g class="rise" style="animation-delay:2.70s">
+<rect x="30" y="1790" width="340" height="189" rx="12" fill="#ffffff" stroke="#ec4899" stroke-opacity=".75"/>
+<rect x="46" y="1804" width="90" height="22" rx="11" fill="#ec4899" fill-opacity=".18" stroke="#ec4899"/>
+<text x="91" y="1820" class="pd" fill="#ec4899" text-anchor="middle">Next Step</text>
+<rect x="30" y="1790" width="340" height="189" rx="12" fill="none" stroke="#ec4899" stroke-width="2" stroke-dasharray="6 6" class="flowx"/>
+<text x="46" y="1854" class="ct">Full Stack Developer Role</text>
+<text x="46" y="1876" class="cs">Java  •  C#  •  .NET</text>
+<text x="46" y="1899" class="cd">•</text><text x="57" y="1899" class="cd">Open to Full Stack, Frontend and</text>
+<text x="57" y="1918" class="cd">Backend roles</text>
+<text x="46" y="1937" class="cd">•</text><text x="57" y="1937" class="cd">Ready to build reliable, scalable</text>
+<text x="57" y="1956" class="cd">applications</text>
+<line x1="370" y1="1820" x2="389" y2="1820" stroke="#ec4899" stroke-width="2" stroke-opacity=".6"/>
+<circle cx="400" cy="1820" r="9" fill="#ffffff" stroke="#ec4899" stroke-width="3"/>
+<circle cx="400" cy="1820" r="9" fill="none" stroke="#ec4899" stroke-width="2"><animate attributeName="r" values="9;22;9" dur="3s" repeatCount="indefinite" begin="4.0s"/><animate attributeName="opacity" values=".8;0;.8" dur="3s" repeatCount="indefinite" begin="4.0s"/></circle>
+</g>
+<polygon points="-9.9,-8.8 12.100000000000001,0 -9.9,8.8" fill="url(#accent)"><animateMotion dur="10.5s" begin="0s" repeatCount="indefinite" path="M400,794 V1985"/></polygon>
+<polygon points="-9.9,-8.8 12.100000000000001,0 -9.9,8.8" fill="url(#accent)"><animateMotion dur="10.5s" begin="3.5s" repeatCount="indefinite" path="M400,794 V1985"/></polygon>
+<polygon points="-9.9,-8.8 12.100000000000001,0 -9.9,8.8" fill="url(#accent)"><animateMotion dur="10.5s" begin="7s" repeatCount="indefinite" path="M400,794 V1985"/></polygon>
+<text x="400" y="2013" class="tg2" text-anchor="middle">▼  to be continued…</text>
+<rect x="40" y="2049" width="6" height="28" rx="3" fill="url(#accent)"/>
+<text x="60" y="2072" class="st" text-anchor="start">Tech Skills</text>
+<rect x="40" y="2101" width="720" height="294" rx="12" fill="#ffffff" stroke="#dbe3ee" stroke-opacity=".8"/>
+<text x="60" y="2141" class="gl" text-anchor="start">Languages</text>
+<rect x="170" y="2119" width="64" height="32" rx="16" fill="#6366f1" fill-opacity=".12" stroke="#6366f1" stroke-width="1.5"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3.5s" begin="0.0s" repeatCount="indefinite"/></rect>
+<text x="202.0" y="2140" class="ch" text-anchor="middle">Java</text>
+<rect x="244" y="2119" width="46" height="32" rx="16" fill="#6366f1" fill-opacity=".12" stroke="#6366f1" stroke-width="1.5"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3.5s" begin="0.3s" repeatCount="indefinite"/></rect>
+<text x="267.0" y="2140" class="ch" text-anchor="middle">C#</text>
+<rect x="300" y="2119" width="37" height="32" rx="16" fill="#6366f1" fill-opacity=".12" stroke="#6366f1" stroke-width="1.5"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3.5s" begin="0.6s" repeatCount="indefinite"/></rect>
+<text x="318.5" y="2140" class="ch" text-anchor="middle">C</text>
+<rect x="347" y="2119" width="118" height="32" rx="16" fill="#6366f1" fill-opacity=".12" stroke="#6366f1" stroke-width="1.5"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3.5s" begin="0.9s" repeatCount="indefinite"/></rect>
+<text x="406.0" y="2140" class="ch" text-anchor="middle">JavaScript</text>
+<text x="60" y="2187" class="gl" text-anchor="start">Frontend</text>
+<rect x="170" y="2165" width="64" height="32" rx="16" fill="#d97706" fill-opacity=".12" stroke="#d97706" stroke-width="1.5"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3.5s" begin="1.2s" repeatCount="indefinite"/></rect>
+<text x="202.0" y="2186" class="ch" text-anchor="middle">HTML</text>
+<rect x="244" y="2165" width="55" height="32" rx="16" fill="#d97706" fill-opacity=".12" stroke="#d97706" stroke-width="1.5"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3.5s" begin="1.5s" repeatCount="indefinite"/></rect>
+<text x="271.5" y="2186" class="ch" text-anchor="middle">CSS</text>
+<rect x="309" y="2165" width="109" height="32" rx="16" fill="#d97706" fill-opacity=".12" stroke="#d97706" stroke-width="1.5"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3.5s" begin="1.8s" repeatCount="indefinite"/></rect>
+<text x="363.5" y="2186" class="ch" text-anchor="middle">Bootstrap</text>
+<rect x="428" y="2165" width="73" height="32" rx="16" fill="#d97706" fill-opacity=".12" stroke="#d97706" stroke-width="1.5"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3.5s" begin="2.1s" repeatCount="indefinite"/></rect>
+<text x="464.5" y="2186" class="ch" text-anchor="middle">React</text>
+<text x="60" y="2233" class="gl" text-anchor="start">Backend</text>
+<rect x="170" y="2211" width="127" height="32" rx="16" fill="#0891b2" fill-opacity=".12" stroke="#0891b2" stroke-width="1.5"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3.5s" begin="2.4s" repeatCount="indefinite"/></rect>
+<text x="233.5" y="2232" class="ch" text-anchor="middle">Spring Boot</text>
+<rect x="307" y="2211" width="64" height="32" rx="16" fill="#0891b2" fill-opacity=".12" stroke="#0891b2" stroke-width="1.5"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3.5s" begin="2.7s" repeatCount="indefinite"/></rect>
+<text x="339.0" y="2232" class="ch" text-anchor="middle">JDBC</text>
+<rect x="381" y="2211" width="109" height="32" rx="16" fill="#0891b2" fill-opacity=".12" stroke="#0891b2" stroke-width="1.5"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3.5s" begin="3.0s" repeatCount="indefinite"/></rect>
+<text x="435.5" y="2232" class="ch" text-anchor="middle">REST APIs</text>
+<rect x="500" y="2211" width="64" height="32" rx="16" fill="#0891b2" fill-opacity=".12" stroke="#0891b2" stroke-width="1.5"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3.5s" begin="3.3s" repeatCount="indefinite"/></rect>
+<text x="532.0" y="2232" class="ch" text-anchor="middle">.NET</text>
+<text x="60" y="2279" class="gl" text-anchor="start">Database</text>
+<rect x="170" y="2257" width="55" height="32" rx="16" fill="#ea580c" fill-opacity=".12" stroke="#ea580c" stroke-width="1.5"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3.5s" begin="3.6s" repeatCount="indefinite"/></rect>
+<text x="197.5" y="2278" class="ch" text-anchor="middle">SQL</text>
+<rect x="235" y="2257" width="73" height="32" rx="16" fill="#ea580c" fill-opacity=".12" stroke="#ea580c" stroke-width="1.5"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3.5s" begin="3.9s" repeatCount="indefinite"/></rect>
+<text x="271.5" y="2278" class="ch" text-anchor="middle">MySQL</text>
+<rect x="318" y="2257" width="91" height="32" rx="16" fill="#ea580c" fill-opacity=".12" stroke="#ea580c" stroke-width="1.5"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3.5s" begin="4.2s" repeatCount="indefinite"/></rect>
+<text x="363.5" y="2278" class="ch" text-anchor="middle">MongoDB</text>
+<text x="60" y="2325" class="gl" text-anchor="start">Tools</text>
+<rect x="170" y="2303" width="55" height="32" rx="16" fill="#ec4899" fill-opacity=".12" stroke="#ec4899" stroke-width="1.5"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3.5s" begin="4.5s" repeatCount="indefinite"/></rect>
+<text x="197.5" y="2324" class="ch" text-anchor="middle">Git</text>
+<rect x="235" y="2303" width="82" height="32" rx="16" fill="#ec4899" fill-opacity=".12" stroke="#ec4899" stroke-width="1.5"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3.5s" begin="4.8s" repeatCount="indefinite"/></rect>
+<text x="276.0" y="2324" class="ch" text-anchor="middle">GitHub</text>
+<text x="60" y="2371" class="gl" text-anchor="start">Core</text>
+<rect x="170" y="2349" width="280" height="32" rx="16" fill="#16a34a" fill-opacity=".12" stroke="#16a34a" stroke-width="1.5"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3.5s" begin="5.1s" repeatCount="indefinite"/></rect>
+<text x="310.0" y="2370" class="ch" text-anchor="middle">Data Structures &amp; Algorithms</text>
+<rect x="40" y="2431" width="6" height="28" rx="3" fill="url(#accent)"/>
+<text x="60" y="2454" class="st" text-anchor="start">Projects</text>
+<rect x="40" y="2483" width="720" height="188" rx="12" fill="#ffffff" stroke="#6366f1" stroke-opacity=".8"/>
+<rect x="56" y="2497" width="118" height="22" rx="11" fill="#6366f1" fill-opacity=".18" stroke="#6366f1"/>
+<text x="115" y="2513" class="pd2" text-anchor="middle">Featured - Java</text>
+<text x="190" y="2514" class="ct" text-anchor="start">Travel Booking System</text>
+<text x="60" y="2545" class="cd" text-anchor="start">A web application for booking and managing travel packages.  Role: Full-Stack Developer</text>
+<text x="60" y="2567" class="tech" text-anchor="start">Java  •  Spring Boot  •  MySQL  •  React  •  HTML  •  CSS</text>
+<text x="60" y="2595" class="cd">•</text><text x="71" y="2595" class="cd">Developed RESTful APIs for travel package management using Spring Boot</text>
+<text x="60" y="2614" class="cd">•</text><text x="71" y="2614" class="cd">Connected MySQL database for storing user and booking data</text>
+<text x="60" y="2633" class="cd">•</text><text x="71" y="2633" class="cd">Designed the React frontend so users can book and manage trips</text>
+<text x="60" y="2652" class="cd">•</text><text x="71" y="2652" class="cd">Implemented user registration, login and booking confirmation</text>
+<rect x="40" y="2689" width="350" height="174" rx="12" fill="#ffffff" stroke="#d97706" stroke-opacity=".8"/>
+<text x="56" y="2723" class="ct" text-anchor="start">E-Real-Estate Website</text>
+<text x="56" y="2751" class="cd" text-anchor="start">Frontend of an online real estate website.</text>
+<text x="56" y="2847" class="tech" text-anchor="start">HTML  •  CSS  •  Bootstrap</text>
+<rect x="410" y="2689" width="350" height="174" rx="12" fill="#ffffff" stroke="#d97706" stroke-opacity=".8"/>
+<text x="426" y="2723" class="ct" text-anchor="start">My University Website</text>
+<text x="426" y="2751" class="cd" text-anchor="start">Multi-page site modelled on V.B.S.</text>
+<text x="426" y="2770" class="cd" text-anchor="start">Purvanchal University - About, Courses,</text>
+<text x="426" y="2789" class="cd" text-anchor="start">Gallery, Faculty, Contact, Registration and</text>
+<text x="426" y="2808" class="cd" text-anchor="start">Login pages.</text>
+<text x="426" y="2847" class="tech" text-anchor="start">HTML  •  CSS  •  Bootstrap</text>
+<rect x="40" y="2879" width="350" height="136" rx="12" fill="#ffffff" stroke="#d97706" stroke-opacity=".8"/>
+<text x="56" y="2913" class="ct" text-anchor="start">UPPCL Demo Website</text>
+<text x="56" y="2941" class="cd" text-anchor="start">Demo frontend of the UPPCL electricity</text>
+<text x="56" y="2960" class="cd" text-anchor="start">services website.</text>
+<text x="56" y="2999" class="tech" text-anchor="start">HTML  •  CSS  •  Bootstrap</text>
+<rect x="410" y="2879" width="350" height="136" rx="12" fill="#ffffff" stroke="#d97706" stroke-opacity=".8"/>
+<text x="426" y="2913" class="ct" text-anchor="start">My Portfolio Website</text>
+<text x="426" y="2941" class="cd" text-anchor="start">Personal portfolio presenting my skills,</text>
+<text x="426" y="2960" class="cd" text-anchor="start">education and projects.</text>
+<text x="426" y="2999" class="tech" text-anchor="start">HTML  •  CSS  •  Bootstrap</text>
+<rect x="40" y="3051" width="6" height="28" rx="3" fill="url(#accent)"/>
+<text x="60" y="3074" class="st" text-anchor="start">Certifications</text>
+<rect x="40" y="3103" width="720" height="214" rx="12" fill="#ffffff" stroke="#dbe3ee" stroke-opacity=".8"/>
+<circle cx="70" cy="3135" r="11" fill="#16a34a" fill-opacity=".18" stroke="#16a34a"/>
+<text x="70" y="3140" class="ck" text-anchor="middle">✓</text>
+<text x="92" y="3133" class="cd2b" text-anchor="start">Full Stack Java Development</text>
+<text x="92" y="3153" class="tg2" text-anchor="start">Simplilearn  •  2024</text>
+<circle cx="430" cy="3135" r="11" fill="#16a34a" fill-opacity=".18" stroke="#16a34a"/>
+<text x="430" y="3140" class="ck" text-anchor="middle">✓</text>
+<text x="452" y="3133" class="cd2b" text-anchor="start">Data Structures and Algorithms</text>
+<text x="452" y="3153" class="tg2" text-anchor="start">Simplilearn  •  2024</text>
+<circle cx="70" cy="3201" r="11" fill="#16a34a" fill-opacity=".18" stroke="#16a34a"/>
+<text x="70" y="3206" class="ck" text-anchor="middle">✓</text>
+<text x="92" y="3195" class="cd2b" text-anchor="start">A-Z of Back-end and Database</text>
+<text x="92" y="3213" class="cd2b" text-anchor="start">Development</text>
+<text x="92" y="3233" class="tg2" text-anchor="start">Simplilearn  •  2024</text>
+<circle cx="430" cy="3201" r="11" fill="#16a34a" fill-opacity=".18" stroke="#16a34a"/>
+<text x="430" y="3206" class="ck" text-anchor="middle">✓</text>
+<text x="452" y="3199" class="cd2b" text-anchor="start">API Endpoints and Communication</text>
+<text x="452" y="3219" class="tg2" text-anchor="start">Simplilearn  •  2024</text>
+<circle cx="70" cy="3267" r="11" fill="#16a34a" fill-opacity=".18" stroke="#16a34a"/>
+<text x="70" y="3272" class="ck" text-anchor="middle">✓</text>
+<text x="92" y="3265" class="cd2b" text-anchor="start">All About Planning and Designing</text>
+<text x="92" y="3285" class="tg2" text-anchor="start">Simplilearn  •  2024</text>
+<rect x="40" y="3353" width="6" height="28" rx="3" fill="url(#accent)"/>
+<text x="60" y="3376" class="st" text-anchor="start">Strengths &amp; Hobbies</text>
+<rect x="40" y="3405" width="350" height="188" rx="12" fill="#ffffff" stroke="#0891b2" stroke-opacity=".8"/>
+<rect x="410" y="3405" width="350" height="188" rx="12" fill="#ffffff" stroke="#ec4899" stroke-opacity=".8"/>
+<text x="60" y="3435" class="ct" text-anchor="start">Strengths</text>
+<text x="430" y="3435" class="ct" text-anchor="start">Hobbies</text>
+<text x="60" y="3463" class="cd">•</text><text x="71" y="3463" class="cd">Quick learner and highly adaptable</text>
+<text x="60" y="3485" class="cd">•</text><text x="71" y="3485" class="cd">Good problem-solving ability</text>
+<text x="60" y="3507" class="cd">•</text><text x="71" y="3507" class="cd">Strong understanding of core Java, C#</text>
+<text x="71" y="3529" class="cd">and web technologies</text>
+<text x="60" y="3551" class="cd">•</text><text x="71" y="3551" class="cd">Languages: Hindi, English (read &amp;</text>
+<text x="71" y="3573" class="cd">write)</text>
+<text x="430" y="3463" class="cd">•</text><text x="441" y="3463" class="cd">Exploring technology trends</text>
+<text x="430" y="3485" class="cd">•</text><text x="441" y="3485" class="cd">Web development and research</text>
+<text x="430" y="3507" class="cd">•</text><text x="441" y="3507" class="cd">Learning new programming languages</text>
+<rect x="40" y="3629" width="720" height="130" rx="16" fill="url(#bg)" stroke="url(#accent)" stroke-width="1.5"/>
+<text x="400" y="3671" class="ft" text-anchor="middle">Open to opportunities</text>
+<text x="400" y="3699" class="rl2" text-anchor="middle">Full Stack  •  Frontend  •  Backend</text>
+<text x="400" y="3729" class="ch" text-anchor="middle">linkedin.com/in/vipin214313   |   github.com/vipin214313</text>
+<polygon points="-6.3,-5.6 7.699999999999999,0 -6.3,5.6" fill="url(#accent)"><animateMotion dur="4s" begin="0s" repeatCount="indefinite" path="M70,3747 H730"/></polygon>
+<line x1="70" y1="3747" x2="730" y2="3747" stroke="#6366f1" stroke-width="2" stroke-dasharray="3 9" class="flowx"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1MzYzZTQ3Mi0xYWZlLTRlODktYWJhNi0zYTZhMWQxNTJlZTUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNdn4FYS9VSOgEEI9gnlQ/UAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxNzdlODk1OC00MmUyLTRmZmQtOTliNi0zZTMxYTE1NzY0NTNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo7UW4wClVs3BkduJdg0libAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggcmqyLy2c7Q1IxoVOzm49Bw0A2QXF24AVYYACkHZ9N8akZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLFiQj6/Pl5VfoQIFN4oBWQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPo+QxH2iK0m0Zn0sAOXhcbvNJGbIgjuJU6AqttYPpaiZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0Gb8+Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjUzNjNlNDcyLTFhZmUtNGU4OS1hYmE2LTNhNmExZDE1MmVlNS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQ3MmM4ZTlmLTc5YjctNDEwYi05M2YzLTM2OTlkMmUyZGMyNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCByarIvLZztDUjGhU7Obj0HDQDZBcXbgBVhgAKQdn03xqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggMqddW0MJgedF+o9axPKKt34vDv30UzXVsm5FvOZNEJuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggOOzLHc1AbGZhdxCtHsN3+vLT7j5n/uXLJF2o/A2tlcZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGjQ6/PBvo9uOPkAuS2FLh590v2I26nKUT7bH3fPlC36b62+9cANMAmkvmymI8uUfq1GdQOyel682aQjPeTR9yc=</c2pa:manifest></metadata></svg>
